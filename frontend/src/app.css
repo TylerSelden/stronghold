@@ -19,4 +19,22 @@
 @theme {
   --font-sans: "Inter", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
+
+  --color-bg: #11191d;
+	--color-surface: #192328;
+	--color-surface-2: #202d33;
+  --color-fg: #e8eff1;
+	--color-accent-fg: #142b24;
+  --color-muted: #a1b0b6;
+  --color-line: #313841;
+  --color-accent: #4cbd9e;
+  --color-accent-hover: #83d7b8;
+  --color-accent-soft: #203d36;
+  --color-danger: #ff8585;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-fg;
+  }
 }
